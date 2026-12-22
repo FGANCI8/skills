@@ -1,0 +1,4 @@
+interface:
+  display_name: "Renova Aura PTaaS Security Auditor"
+  short_description: "Testa segurança com autorização e evidências"
+  default_prompt: "Use $renova-aura-ptaas-security-auditor para avaliar esta superfície dentro do escopo autorizado, com testes seguros e evidências reproduzíveis."
